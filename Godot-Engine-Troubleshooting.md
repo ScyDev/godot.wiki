@@ -16,4 +16,4 @@ If you bump into that object with another object that you can control, then sudd
 
 ## Using PolygonPathFinder
 
-If you'd like to use PolgonPathFinder from code, this  script should help you get started.
+If you'd like to use PolgonPathFinder from code, this [[PolygonPathFinder-Demo-GD-Script]] should help you get started.
