@@ -13,3 +13,7 @@ As time passes, they may get fixed. If so, please edit this page :)
 * self.set_linear_velocity(vel) must be called in _fixed_process() right from the start when the script beginns running. If not, then physics seem to be suspended for that object and set_linear_velocity() shows no effect.
 So it can't have an if that tests negative when the script starts, for example.
 If you bump into that object with another object that you can control, then suddenly physics are working again and set_linear_velocity() shows an effect.
+
+## Using PolygonPathFinder
+
+If you'd like to use PolgonPathFinder from code, this  script should help you get started.
