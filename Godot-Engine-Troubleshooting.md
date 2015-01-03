@@ -4,7 +4,7 @@ As time passes, they may get fixed. If so, please edit this page :)
 
 ## Playing Sounds in AnimationPlayer
 
-* When working with a play track (playing a sound on a SamplePlayer by keyframe) make sure to use discreete mode instead of continuous, or your sound sample will be triggered every step of the animation.
+* When working with a play track (playing a sound on a SamplePlayer by keyframe) make sure to use discrete mode instead of continuous, or your sound sample will be triggered every step of the animation.
 
 ## 3D Physics on RigidBody
 
