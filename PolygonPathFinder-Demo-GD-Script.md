@@ -1,4 +1,17 @@
 ```
+demo finding path from f to t.
+
++-------+-------+
+|       |       |
+| f     |       |
++-------+-------+
+        |       |
+        | t     |
+        +-------+
+
+```
+
+```
 
 extends Spatial
 
@@ -58,7 +71,7 @@ func _ready():
 	
 	pf.setup(points, connections)
 	
-	var path = pf.find_path(Vector2(2, 8), Vector2(17, 19))
+	var path = pf.find_path(Vector2(2, 8), Vector2(12, 19))
 	
 	print("path: ",path)
 	for step in path:
