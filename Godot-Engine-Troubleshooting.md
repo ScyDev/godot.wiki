@@ -21,5 +21,6 @@ If you'd like to use PolgonPathFinder from code, this [[PolygonPathFinder-Demo-G
 ## Inexplicable game crash on function call
 
 See this issue: https://github.com/okamstudio/godot/issues/1040
+
 Maybe this helps you prevent a crash that makes no sense.
 
