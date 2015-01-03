@@ -27,14 +27,14 @@ func _ready():
 	points.push_back(Vector2(10, 10))	#2
 	points.push_back(Vector2(0, 10))	#3
 	#points.push_back(Vector2(0, 0))	#0  # don't duplicate vertices
-	connections.push_back(0)
-	connections.push_back(1)
-	connections.push_back(1)
-	connections.push_back(2)
-	connections.push_back(2)
+	connections.push_back(0) # connect vertex 0 ...
+	connections.push_back(1) # ... to 1
+	connections.push_back(1) # connect vertex 1 ...
+	connections.push_back(2) # ... to 2
+	connections.push_back(2) # etc.
 	connections.push_back(3)
-	connections.push_back(3)
-	connections.push_back(0)
+	connections.push_back(3) # connect vertex 3 ...
+	connections.push_back(0) # back to vertex 0, to close the polygon
 
 	# poly 2
 	#points.push_back(Vector2(10, 0))	#1
