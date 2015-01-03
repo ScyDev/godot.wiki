@@ -1,4 +1,4 @@
-'''
+```
 
 extends Spatial
 
@@ -64,4 +64,4 @@ func _ready():
 	for step in path:
 		print("step: ",step)
 
-'''
+```
