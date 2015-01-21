@@ -26,7 +26,9 @@ Maybe this helps you prevent a crash that makes no sense.
 
 ## Suddenly no print() output in the console
 
-Godot seems to have some kind of maximal output buffer and if you print more than it can hold, nothing is displayed on the console at all.
+Happens when printing inside a loop. If it's an endless loop or just very many iterations, all the print() calls inside the loop will never show.
+
+(prior guess: Godot seems to have some kind of maximal output buffer and if you print more than it can hold, nothing is displayed on the console at all.)
 
 ** Debug Process Started **
 ** Debug Process Stopped **
