@@ -2,6 +2,12 @@ Until there is a public Godot wiki that can be edited by the community I'll use 
 
 As time passes, they may get fixed. If so, please edit this page :)
 
+## Using print() for debug messages
+
+Start Godot from command line with "godot -d" in order to see all print() output. The "Output" window in the editor does not always capture all of the output, which can be very confusing and misleading.
+
+https://github.com/okamstudio/godot/issues/1287
+
 ## Playing Sounds in AnimationPlayer
 
 * When working with a play track (playing a sound on a SamplePlayer by keyframe) make sure to use discrete mode instead of continuous, or your sound sample will be triggered every step of the animation.
@@ -35,3 +41,6 @@ Happens when printing inside a loop. If it's an endless loop or just very many i
 
 This happens easily when printing messages in nested loops.
 
+## Recursive references
+
+Watch out for recursive references in your arrays or directories. This will lead to your game crashing when issuing such a var to print().
