@@ -37,6 +37,16 @@ Program received signal SIGSEGV, Segmentation fault.
 <<Listing of stack frames as before, but with local variable values populated. In Godot's case this can potentially show you the script line where the error occurred.>>
 ```
 
+## yield() crashes game
+
+The yield() function of Godot seems to be very unstable. On at least 5 different occasions (separate pieces of code) the use of something like
+```
+var playingAnim = yield(explosion.get_node("AnimationPlayer"), "finished")
+```
+ in a game with lots of interacting objects led to reproducable crashes.
+
+Check this if your game crashes for no reason. Disable all calls to yield() and see if the crash still happens.
+
 ## Using print() for debug messages
 
 Start Godot from command line with "godot -d" in order to see all print() output. The "Output" window in the editor does not always capture all of the output, which can be very confusing and misleading.
