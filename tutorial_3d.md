@@ -3,7 +3,12 @@
 
 ### Introduction
 
-Until then, watch these two tutorial videos by the wonderful Calum Knott:
+Creating a 3D game can be challenging. That extra Z coordinate makes many of the common techniques that helped to make 2D games simple no longer work. To aid in this transition, it is worth mentioning that Godot uses very similar APIs for 2D and 3D. Most nodes are the same and are present in both 2D and 3D versions. In fact, it is worth checking the 3D platformer tutorial, or the 3D kinematic character tutorials, which are almost identical to their 2D counterparts.
+
+In 3D, math is a little more complex than in 2D, so also checking the [vector math tutorials](https://github.com/okamstudio/godot/wiki#math) in the wiki (which were specially created for game developers, not mathematicians or engineers) will help pave the way into efficiently developing 3D games.
+
+### Quick Start
+If you already have an idea what it means to build a 3D game, get a quick start by watching these videos by Calum Knott:
 
 goDot Engine - "Building a 3D game (Tractor Trouble)" Part 1 - CalumK 
 [https://www.youtube.com/watch?v=RvRQkGcxJSY]
@@ -11,11 +16,6 @@ goDot Engine - "Building a 3D game (Tractor Trouble)" Part 1 - CalumK
 goDot Engine - "Building a 3D game (Tractor Trouble)" Part 2 - CalumK 
 [https://www.youtube.com/watch?v=a9zomlVEbbY]
 
-
-
-Creating a 3D game can be challenging. That extra Z coordinate makes many of the common techniques that helped to make 2D games simple no longer work. To aid in this transition, it is worth mentioning that Godot uses very similar APIs for 2D and 3D. Most nodes are the same and are present in both 2D and 3D versions. In fact, it is worth checking the 3D platformer tutorial, or the 3D kinematic character tutorials, which are almost identical to their 2D counterparts.
-
-In 3D, math is a little more complex than in 2D, so also checking the [vector math tutorials](https://github.com/okamstudio/godot/wiki#math) in the wiki (which were specially created for game developers, not mathematicians or engineers) will help pave the way into efficiently developing 3D games.
 
 ### Spatial Node
 
