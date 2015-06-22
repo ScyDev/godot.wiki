@@ -6,7 +6,7 @@ Why is this special for a wiki?
 Because the official Godot wiki is closed to public edits. The community can not improve it. Which of course is pretty bad for an open source project.
 
 This is a fork of the [official Godot wiki](https://github.com/okamstudio/godot/wiki).
-I will update this fork in regular intervals.
+I will pull changes from official in regular intervals.
 And of course, if they ever choose to open their wiki, I will glady remove this fork to avoid unnecessary confusion.
 
 
