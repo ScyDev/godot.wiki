@@ -2,6 +2,7 @@
 # Public Godot Engine Wiki
 
 This wiki can be edited by anyone in the Godot community.
+
 Why is this special for a wiki?
 Because the official Godot wiki is closed to public edits. The community can not improve it. Which of course is pretty bad for an open source project.
 
