@@ -10,10 +10,10 @@ I will update this fork in regular intervals.
 And of course, if they ever choose to open their wiki, I will glady remove this fork to avoid unnecessary confusion.
 
 
+# Notice!
+
 
 Items in ~~strikethrough~~ mean **the feature exists**, but documentation for it has not been written yet.
-
-# Notice!
 
 Some types and method names changed recently, please read this:
 * [SceneMainLoop -> SceneTree Notes](devel_scene_tree)
