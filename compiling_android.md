@@ -2,6 +2,8 @@
 
 For most cases, using the built in deployer and export templates is good enough. Compiling the Android APK manually is mostly useful for custom builds or custom packages for the deployer.
 
+Also, you still need to do all the steps mentioned in the [exporting for Android](export_android) tutorial before attempting your custom export template.
+
 ### Requirements
 
 For compiling under Windows, the following is requiered:
@@ -23,7 +25,7 @@ Go to the root dir of the engine source code and type:
 C:\godot> scons platform=android
 ```
 
-This should result in a regular .so in \bin folder as if it was compiled with flags: `tools=no target=debug`
+This should result in a regular .so in \bin folder as if it was compiled with flags: `tools=no target=debug`. The resulting file will be huge because it will contain all debug symbols, so for next builds, using "target=release_debug" or "target=release" is recommended.
 
 Copy the .so to the libs/armeabi Android folder (or symlink if you are in Linux or OSX). Note: Git does not support empty directories so you will have to create it if it does not exist:
 
@@ -35,20 +37,21 @@ C:\godot> mkdir platform/android/java/libs/armeabi
 Then copy or symlink: 
 
 ```
-C:\godot> copy bin/libgodot_android.debug.so platform/android/java/libs/armeabi/libgodot_android.so
+C:\godot> copy bin/libgodot.android.<version you compiled>.so platform/android/java/libs/armeabi/libgodot_android.so
 
 alternatively if you are under unix you can symlink:
 
-user@host:~/godot$ ln -s platform/android/libgodot_android.debug.so platform/android/java/libs/armeabi/libgodot_android.so
+user@host:~/godot$ ln -s bin/libgodot.android.<version you compiled>.so platform/android/java/libs/armeabi/libgodot_android.so
 
 ```
+Remember that only *one* of libgodot_android.so must exist for each platform, for each build type (release, debug, etc), it must be replaced.
 
 **Note**: The file inside libs/armeabi must be renamed to **"libgodot_android.so"**, or else unsatisfied link error will happen at runtime.
 
 If you also want to include support for x86 Android, add the following compile flag: `x86=yes` , then copy/symlink the resulting folder to the x86 folder:
 
 ```
-C:\godot> cp bin/libgodot_android.debug.x86.so platform/android/java/libs/x86/libgodot_android.so
+C:\godot> cp bin/libgodot.android.<version you compiled>.x86.so platform/android/java/libs/x86/libgodot_android.so
 ```
 
 This will create a fat binary that works in both platforms, but will add about 6 megabytes to the APK. 
@@ -152,3 +155,6 @@ If the application runs but exits immediately, there might be one of the followi
 In any case, "adb logcat" should also show the cause of the error. 
 
 
+
+
+(c) Juan Linietsky, Ariel Manzur, Distributed under the terms of the [CC By](https://creativecommons.org/licenses/by/3.0/legalcode) license.

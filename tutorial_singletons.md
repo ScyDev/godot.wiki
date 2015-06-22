@@ -35,9 +35,10 @@ var player_vars = get_node("/root/playervariables")
 
 ```
 
-### Scene Switcher
+### Custom Scene Switcher
 
-This short tutorial will explain how to make a scene switcher by using autoload.
+This short tutorial will explain how to make a scene switcher by using autoload. For simple scene switching, the [SceneTree.change_scene](class_scenetree#change_scene) method suffices (described [previously](tutorial_scene_main_loop#changing-current-scene) ), so this method is for more complex behaviors when switching scenes.
+
 First download the template from here: [autoload.zip](media/autoload.zip), then open it.
 
 Two scenes are present, scene_a.scn and scene_b.scn on an otherwise empty project. Each are identical and contain a button connected to a callback for going to the opposite scene. When the project runs, it starts n scene_a.scn. However, this does nothing and pressing the button does not work.
@@ -74,21 +75,41 @@ func _ready():
 
 ```
 
-Next, is the function for changing scene. This function will erase the current scene and replace it by the requested one:
+Next, is the function for changing scene. This function will erase the current scene and replace it by the requested one. 
 
 ```python
 
-func goto_scene(scene):
-        # remove current scene from root and enqueue it for deletion
-        get_tree().get_root().remove(current_scene)
-        current_scene.queue_free()
+func goto_scene(path):
 
-        # load and add new scene to root
-        var s = ResourceLoader.load(scene)
-        current_scene = s.instance()
-        get_tree().get_root().add_child(current_scene)
+	# This function will usually be called from a signal callback,
+	# or some other function from the running scene.
+	# Deleting the current scene at this point might be
+	# a bad idea, because it may be inside of a callback or function of it.
+	# The worst case will be a crash or unexpected behavior.
+
+	# The way around this is deferring the load to a later time, when
+	# it is ensured that no code from the current scene is running:
+
+	call_deferred("_deferred_goto_scene",path)
+
+
+func _deferred_goto_scene(path):
+
+	# Immediately free the current scene,
+	# there is no risk here.	
+	current_scene.free()
+
+	# Load new scene
+	var s = ResourceLoader.load(path)
+
+	# Instance the new scene
+	current_scene = s.instance()
+
+	# Add it to the active scene, as child of root
+	get_tree().get_root().add_child(current_scene)
 
 ```
+As mentioned in the comments above, we really want to avoid the situation of having the current scene being deleted while being used (code from functions of it being run), so using [Object.call_deferred](class_object#call_deferred) is desired at this point. The result is that execution of the commands in the second function will happen at an immediate later time when no code from the current scene is running.
 
 Finally, all that is left is to fill the empty functions in scene_a.gd and scene_b.gd:
 
@@ -121,3 +142,5 @@ Finally, by running the project it's possible to switch bewtween both scenes y p
 
 
 
+
+(c) Juan Linietsky, Ariel Manzur, Distributed under the terms of the [CC By](https://creativecommons.org/licenses/by/3.0/legalcode) license.

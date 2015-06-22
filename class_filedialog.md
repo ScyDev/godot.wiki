@@ -19,6 +19,8 @@ Dialog for selecting files or directories in the filesystem.
   * [VBoxContainer](class_vboxcontainer)  **[get&#95;vbox](#get_vbox)**  **(** **)**
   * void  **[set&#95;access](#set_access)**  **(** [int](class_int) access  **)**
   * [int](class_int)  **[get&#95;access](#get_access)**  **(** **)** const
+  * void  **[set&#95;show&#95;hidden&#95;files](#set_show_hidden_files)**  **(** [bool](class_bool) arg0  **)**
+  * [bool](class_bool)  **[is&#95;showing&#95;hidden&#95;files](#is_showing_hidden_files)**  **(** **)** const
   * void  **[invalidate](#invalidate)**  **(** **)**
 
 ###  Signals  
@@ -27,7 +29,7 @@ Dialog for selecting files or directories in the filesystem.
   *  **file&#95;selected**  **(** [String](class_string) path  **)**
 
 ###  Numeric Constants  
-  * **MODE_OPEN_FILE** = **0** - Editor will not allow to select unexisting files.
+  * **MODE_OPEN_FILE** = **0** - Editor will not allow to select nonexistent files.
   * **MODE_OPEN_FILES** = **1**
   * **MODE_OPEN_DIR** = **2**
   * **MODE_SAVE_FILE** = **3** - Editor will warn when a file exists.

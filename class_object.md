@@ -10,6 +10,7 @@ Base class for all non built-in types.
   * void  **[&#95;init](#_init)**  **(** **)** virtual
   * void  **[&#95;notification](#_notification)**  **(** [int](class_int) what  **)** virtual
   * void  **[&#95;set](#_set)**  **(** [String](class_string) property, var value  **)** virtual
+  * void  **[free](#free)**  **(** **)**
   * [String](class_string)  **[get&#95;type](#get_type)**  **(** **)** const
   * [bool](class_bool)  **[is&#95;type](#is_type)**  **(** [String](class_string) type  **)** const
   * void  **[set](#set)**  **(** [String](class_string) property, var value  **)**
@@ -24,6 +25,7 @@ Base class for all non built-in types.
   * [bool](class_bool)  **[has&#95;meta](#has_meta)**  **(** [String](class_string) name  **)** const
   * [StringArray](class_stringarray)  **[get&#95;meta&#95;list](#get_meta_list)**  **(** **)** const
   * void  **[add&#95;user&#95;signal](#add_user_signal)**  **(** [String](class_string) signal, [Array](class_array) arguments=Array()  **)**
+  * [bool](class_bool)  **[has&#95;user&#95;signal](#has_user_signal)**  **(** [String](class_string) signal  **)** const
   * void  **[emit&#95;signal](#emit_signal)**  **(** [String](class_string) signal, var arg0=NULL, var arg1=NULL, var arg2=NULL, var arg3=NULL, var arg4=NULL  **)**
   * void  **[call](#call)**  **(** [String](class_string) method, var arg0=NULL, var arg1=NULL, var arg2=NULL, var arg3=NULL, var arg4=NULL, var arg5=NULL, var arg6=NULL, var arg7=NULL, var arg8=NULL, var arg9=NULL  **)**
   * void  **[call&#95;deferred](#call_deferred)**  **(** [String](class_string) method, var arg0=NULL, var arg1=NULL, var arg2=NULL, var arg3=NULL, var arg4=NULL  **)**
@@ -40,6 +42,7 @@ Base class for all non built-in types.
   * void  **[property&#95;list&#95;changed&#95;notify](#property_list_changed_notify)**  **(** **)**
   * [String](class_string)  **[XL&#95;MESSAGE](#XL_MESSAGE)**  **(** [String](class_string) message  **)** const
   * [String](class_string)  **[tr](#tr)**  **(** [String](class_string) message  **)** const
+  * [bool](class_bool)  **[is&#95;queued&#95;for&#95;deletion](#is_queued_for_deletion)**  **(** **)** const
 
 ###  Signals  
   *  **script&#95;changed**  **(** **)**

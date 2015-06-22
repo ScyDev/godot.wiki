@@ -2,7 +2,7 @@
 
 For compiling under Windows, the following is requiered:
 
-*  [Visual C++](http://www.microsoft.com/visualstudio) Visual C++ or Visual C++ Express compiler.
+*  [Visual C++](http://www.microsoft.com/visualstudio) Visual C++ or Visual C++ Express compiler (2010 and 2013 are known to work, 2015 does not yet). **Make sure you get a version that can compile for C++, Desktop**.
 *  [Python 2.7+](http://www.python.org/getit/releases/2.7/) Python 2.7+ (3.0 is untested as of now). Using the 32-bits installer is recommended.
 *  [SCons](http://www.scons.org) SCons build system.
 
@@ -27,12 +27,21 @@ For most projects, using only scripting is enough but when development in C++ is
 C:\path_to_sdk\vcvarsall.bat &&  scons bin/godot_win.exe
 ```
 
+**NOTE:** It seems the latest Visual Studio does not include a desktop command prompt (No, Native tools for x86 is not it). The only way to build it seems to be by running:
+
+```
+"C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\vcvarsall.bat" && c:\python27\scons p=windows
+```
+
+(or however your VS and Scons are installed)
+
+
 # Cross Compiling
 
 If you are a Linux or Mac user, you need to install mingw32 and mingw-w64. Under Ubuntu or Debian, just run the following commands:
 
 ```
-apt-get install ming32 mingw-w64
+apt-get install mingw32 mingw-w64
 ```
 
 If you are using other distro, scons will check for the following binaries:
@@ -90,3 +99,6 @@ However, if you are writing your custom modules or custom C++ code, you might in
 You don't even need to copy them, you can just reference the resulting files in the bin\ directory of your Godot source folder, so the next time you build you automatically have the custom templates referenced.
 
 
+
+
+(c) Juan Linietsky, Ariel Manzur, Distributed under the terms of the [CC By](https://creativecommons.org/licenses/by/3.0/legalcode) license.

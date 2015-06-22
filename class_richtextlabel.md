@@ -24,12 +24,17 @@ Label that displays rich text.
   * [bool](class_bool)  **[is&#95;scroll&#95;active](#is_scroll_active)**  **(** **)** const
   * void  **[set&#95;scroll&#95;follow](#set_scroll_follow)**  **(** [bool](class_bool) follow  **)**
   * [bool](class_bool)  **[is&#95;scroll&#95;following](#is_scroll_following)**  **(** **)** const
+  * [Object](class_object)  **[get&#95;v&#95;scroll](#get_v_scroll)**  **(** **)**
   * void  **[set&#95;tab&#95;size](#set_tab_size)**  **(** [int](class_int) spaces  **)**
   * [int](class_int)  **[get&#95;tab&#95;size](#get_tab_size)**  **(** **)** const
   * void  **[set&#95;selection&#95;enabled](#set_selection_enabled)**  **(** [bool](class_bool) enabled  **)**
   * [bool](class_bool)  **[is&#95;selection&#95;enabled](#is_selection_enabled)**  **(** **)** const
   * [int](class_int)  **[parse&#95;bbcode](#parse_bbcode)**  **(** [String](class_string) bbcode  **)**
   * [int](class_int)  **[append&#95;bbcode](#append_bbcode)**  **(** [String](class_string) bbcode  **)**
+  * void  **[set&#95;bbcode](#set_bbcode)**  **(** [String](class_string) text  **)**
+  * [String](class_string)  **[get&#95;bbcode](#get_bbcode)**  **(** **)** const
+  * void  **[set&#95;use&#95;bbcode](#set_use_bbcode)**  **(** [bool](class_bool) enable  **)**
+  * [bool](class_bool)  **[is&#95;using&#95;bbcode](#is_using_bbcode)**  **(** **)** const
 
 ###  Signals  
   *  **meta&#95;clicked**  **(** [Nil](class_nil) meta  **)**

@@ -29,6 +29,8 @@ Physics 2D Server.
   * [Matrix32](class_matrix32)  **[area&#95;get&#95;shape&#95;transform](#area_get_shape_transform)**  **(** [RID](class_rid) area, [int](class_int) shape_idx  **)** const
   * void  **[area&#95;remove&#95;shape](#area_remove_shape)**  **(** [RID](class_rid) area, [int](class_int) shape_idx  **)**
   * void  **[area&#95;clear&#95;shapes](#area_clear_shapes)**  **(** [RID](class_rid) area  **)**
+  * void  **[area&#95;set&#95;layer&#95;mask](#area_set_layer_mask)**  **(** [RID](class_rid) area, [int](class_int) mask  **)**
+  * void  **[area&#95;set&#95;collision&#95;mask](#area_set_collision_mask)**  **(** [RID](class_rid) area, [int](class_int) mask  **)**
   * void  **[area&#95;set&#95;param](#area_set_param)**  **(** [RID](class_rid) area, [int](class_int) param, var value  **)**
   * void  **[area&#95;set&#95;transform](#area_set_transform)**  **(** [RID](class_rid) area, [Matrix32](class_matrix32) transform  **)**
   * void  **[area&#95;get&#95;param](#area_get_param)**  **(** [RID](class_rid) area, [int](class_int) param  **)** const
@@ -59,8 +61,8 @@ Physics 2D Server.
   * [int](class_int)  **[body&#95;get&#95;continuous&#95;collision&#95;detection&#95;mode](#body_get_continuous_collision_detection_mode)**  **(** [RID](class_rid) body  **)** const
   * void  **[body&#95;set&#95;layer&#95;mask](#body_set_layer_mask)**  **(** [RID](class_rid) body, [int](class_int) mask  **)**
   * [int](class_int)  **[body&#95;get&#95;layer&#95;mask](#body_get_layer_mask)**  **(** [RID](class_rid) body, [int](class_int) arg1  **)** const
-  * void  **[body&#95;set&#95;user&#95;mask](#body_set_user_mask)**  **(** [RID](class_rid) body, [int](class_int) mask  **)**
-  * [int](class_int)  **[body&#95;get&#95;user&#95;mask](#body_get_user_mask)**  **(** [RID](class_rid) body, [int](class_int) arg1  **)** const
+  * void  **[body&#95;set&#95;collision&#95;mask](#body_set_collision_mask)**  **(** [RID](class_rid) body, [int](class_int) mask  **)**
+  * [int](class_int)  **[body&#95;get&#95;collision&#95;mask](#body_get_collision_mask)**  **(** [RID](class_rid) body, [int](class_int) arg1  **)** const
   * void  **[body&#95;set&#95;param](#body_set_param)**  **(** [RID](class_rid) body, [int](class_int) param, [float](class_float) value  **)**
   * [float](class_float)  **[body&#95;get&#95;param](#body_get_param)**  **(** [RID](class_rid) body, [int](class_int) param  **)** const
   * void  **[body&#95;set&#95;state](#body_set_state)**  **(** [RID](class_rid) body, [int](class_int) state, var value  **)**
@@ -71,9 +73,14 @@ Physics 2D Server.
   * void  **[body&#95;remove&#95;collision&#95;exception](#body_remove_collision_exception)**  **(** [RID](class_rid) body, [RID](class_rid) excepted_body  **)**
   * void  **[body&#95;set&#95;max&#95;contacts&#95;reported](#body_set_max_contacts_reported)**  **(** [RID](class_rid) body, [int](class_int) amount  **)**
   * [int](class_int)  **[body&#95;get&#95;max&#95;contacts&#95;reported](#body_get_max_contacts_reported)**  **(** [RID](class_rid) body  **)** const
+  * void  **[body&#95;set&#95;one&#95;way&#95;collision&#95;direction](#body_set_one_way_collision_direction)**  **(** [RID](class_rid) normal, [Vector2](class_vector2) arg1  **)**
+  * [Vector2](class_vector2)  **[body&#95;get&#95;one&#95;way&#95;collision&#95;direction](#body_get_one_way_collision_direction)**  **(** [RID](class_rid) arg0  **)** const
+  * void  **[body&#95;set&#95;one&#95;way&#95;collision&#95;max&#95;depth](#body_set_one_way_collision_max_depth)**  **(** [RID](class_rid) normal, [float](class_float) arg1  **)**
+  * [float](class_float)  **[body&#95;get&#95;one&#95;way&#95;collision&#95;max&#95;depth](#body_get_one_way_collision_max_depth)**  **(** [RID](class_rid) arg0  **)** const
   * void  **[body&#95;set&#95;omit&#95;force&#95;integration](#body_set_omit_force_integration)**  **(** [RID](class_rid) body, [bool](class_bool) enable  **)**
   * [bool](class_bool)  **[body&#95;is&#95;omitting&#95;force&#95;integration](#body_is_omitting_force_integration)**  **(** [RID](class_rid) body  **)** const
   * void  **[body&#95;set&#95;force&#95;integration&#95;callback](#body_set_force_integration_callback)**  **(** [RID](class_rid) body, [Object](class_object) receiver, [String](class_string) method, var arg3  **)**
+  * [bool](class_bool)  **[body&#95;test&#95;motion](#body_test_motion)**  **(** [RID](class_rid) body, [Vector2](class_vector2) motion, [float](class_float) margin=0.08, [Physics2DTestMotionResult](class_physics2dtestmotionresult) result=NULL  **)**
   * void  **[joint&#95;set&#95;param](#joint_set_param)**  **(** [RID](class_rid) joint, [int](class_int) param, [float](class_float) value  **)**
   * [float](class_float)  **[joint&#95;get&#95;param](#joint_get_param)**  **(** [RID](class_rid) joint, [int](class_int) param  **)** const
   * [RID](class_rid)  **[pin&#95;joint&#95;create](#pin_joint_create)**  **(** [Vector2](class_vector2) anchor, [RID](class_rid) body_a, [RID](class_rid) body_b=RID()  **)**
@@ -99,8 +106,9 @@ Physics 2D Server.
   * **AREA_PARAM_GRAVITY_VECTOR** = **1**
   * **AREA_PARAM_GRAVITY_IS_POINT** = **2**
   * **AREA_PARAM_GRAVITY_POINT_ATTENUATION** = **3**
-  * **AREA_PARAM_DENSITY** = **4**
-  * **AREA_PARAM_PRIORITY** = **5**
+  * **AREA_PARAM_LINEAR_DAMP** = **4**
+  * **AREA_PARAM_ANGULAR_DAMP** = **5**
+  * **AREA_PARAM_PRIORITY** = **6**
   * **AREA_SPACE_OVERRIDE_COMBINE** = **1**
   * **AREA_SPACE_OVERRIDE_DISABLED** = **0**
   * **AREA_SPACE_OVERRIDE_REPLACE** = **2**
@@ -111,7 +119,10 @@ Physics 2D Server.
   * **BODY_PARAM_BOUNCE** = **0**
   * **BODY_PARAM_FRICTION** = **1**
   * **BODY_PARAM_MASS** = **2**
-  * **BODY_PARAM_MAX** = **3**
+  * **BODY_PARAM_GRAVITY_SCALE** = **3**
+  * **BODY_PARAM_LINEAR_DAMP** = **4**
+  * **BODY_PARAM_ANGULAR_DAMP** = **5**
+  * **BODY_PARAM_MAX** = **6**
   * **BODY_STATE_TRANSFORM** = **0**
   * **BODY_STATE_LINEAR_VELOCITY** = **1**
   * **BODY_STATE_ANGULAR_VELOCITY** = **2**

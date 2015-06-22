@@ -167,10 +167,11 @@ Contact monitoring via signals is also available (signals similar to the ones in
 
 ### Area2D
 
-Areas in Godot physics have two main roles:
+Areas in Godot physics have three main roles:
 
 1. Override the space parameters for objects entering them (ie. gravity, gravity direction, gravity type, density, etc).
 2. Monitor when rigid or kinematic bodies enter or exit the area.
+3. Monitor other areas (this is the simplest way to get overlap test)
 
 The second function is the most common. For it to work, the "monitoring" property must be enabled (it is by default). There are two types of signals emitted by this node:
 
@@ -178,11 +179,18 @@ The second function is the most common. For it to work, the "monitoring" propert
 #Simple, high level notification
 body_enter(body:PhysicsBody2D)
 body_exit(body:PhysicsBody2D)
+area_enter(area:Area2D)
+area_exit(body:Area2D)
 
 #Low level shape-based notification
 #notifies which shape specifically in both the body and area are in contact
 body_enter_shape(body_id:int,body:PhysicsBody2D,body_shape_index:int,area_shape_index:idx)
 body_exit_shape(body_id:int,body:PhysicsBody2D,body_shape_index:int,area_shape_index:idx)
+area_enter_shape(area_id:int,area:Area2D,area_shape_index:int,self_shape_index:idx)
+area_exit_shape(area_id:int,area:Area2D,area_shape_index:int,self_shape_index:idx)
+
+Areas also by default receive mouse/touchscreen input, providing a lower-level way than controls to implement this kind of input in a game. Bodies support this by it's disabled by default.
+
 ```
 
 ### Physics Global Variables
@@ -234,9 +242,9 @@ Enjoy doing space queries!
 
 ### Contact Reporting
 
-Remember that not every combination of two bodies can "report" contacts. Static bodies are passive and will not report contacts when hit. Kinematic Bodies will report contacts but only against Rigid/Character bodies. Area2D is also passive and will not report against another Area2D. The following table should make it more visual:
+Remember that not every combination of two bodies can "report" contacts. Static bodies are passive and will not report contacts when hit. Kinematic Bodies will report contacts but only against Rigid/Character bodies. Area2D will report overlap (not detailed contacts) with bodies and with other areas. The following table should make it more visual:
 
-#### In case of overlap, who receives contacts?
+#### In case of overlap, who receives collision information?
 
 | Type      | RigidBody | CharacterBody | KinematicBody | StaticBody | Area |
 |-----------|-----------|---------------|---------------|------------|------|
@@ -244,7 +252,7 @@ Remember that not every combination of two bodies can "report" contacts. Static 
 | **CharacterBody** |    Both   |     Both      |    Both   |  CharacterBody | Area |  
 | **KinematicBody** |    Both   |     Both      |    None   |  None | Area |  
 | **StaticBody** |    RigidBody   |    CharacterBody  |    None   |  None | None |  
-| **Area** |    Area   |    Area  |    Area   |  None | None |  
+| **Area** |    Area   |    Area  |    Area   |  None | Both |  
 
 
 
@@ -252,3 +260,6 @@ Remember that not every combination of two bodies can "report" contacts. Static 
 
 
 
+
+
+(c) Juan Linietsky, Ariel Manzur, Distributed under the terms of the [CC By](https://creativecommons.org/licenses/by/3.0/legalcode) license.

@@ -1,172 +1,180 @@
 
 |  | | | |
 |  --- | ------- | --- | ------- |
-| **@** | [@GDScript](class_@gdscript) |  | [Path2D](class_path2d) | 
-|  | [@Global Scope](class_@global scope) |  | [PathFollow](class_pathfollow) | 
-| **A** | [AABB](class_aabb) |  | [PathFollow2D](class_pathfollow2d) | 
-|  | [AcceptDialog](class_acceptdialog) |  | [PathRemap](class_pathremap) | 
-|  | [AnimatedSprite](class_animatedsprite) |  | [Performance](class_performance) | 
-|  | [AnimatedSprite3D](class_animatedsprite3d) |  | [Physics2DDirectBodyState](class_physics2ddirectbodystate) | 
-|  | [Animation](class_animation) |  | [Physics2DDirectBodyStateSW](class_physics2ddirectbodystatesw) | 
-|  | [AnimationPlayer](class_animationplayer) |  | [Physics2DDirectSpaceState](class_physics2ddirectspacestate) | 
-|  | [AnimationTreePlayer](class_animationtreeplayer) |  | [Physics2DServer](class_physics2dserver) | 
-|  | [Area](class_area) |  | [Physics2DServerSW](class_physics2dserversw) | 
-|  | [Area2D](class_area2d) |  | [Physics2DShapeQueryParameters](class_physics2dshapequeryparameters) | 
-|  | [Array](class_array) |  | [Physics2DShapeQueryResult](class_physics2dshapequeryresult) | 
-|  | [AtlasTexture](class_atlastexture) |  | [PhysicsBody](class_physicsbody) | 
-|  | [AudioServer](class_audioserver) |  | [PhysicsBody2D](class_physicsbody2d) | 
-|  | [AudioServerSW](class_audioserversw) |  | [PhysicsDirectBodyState](class_physicsdirectbodystate) | 
-|  | [AudioStream](class_audiostream) |  | [PhysicsDirectBodyStateSW](class_physicsdirectbodystatesw) | 
-|  | [AudioStreamGibberish](class_audiostreamgibberish) |  | [PhysicsDirectSpaceState](class_physicsdirectspacestate) | 
-|  | [AudioStreamMPC](class_audiostreammpc) |  | [PhysicsServer](class_physicsserver) | 
-|  | [AudioStreamOGGVorbis](class_audiostreamoggvorbis) |  | [PhysicsServerSW](class_physicsserversw) | 
-|  | [AudioStreamResampled](class_audiostreamresampled) |  | [PhysicsShapeQueryParameters](class_physicsshapequeryparameters) | 
-|  | [AudioStreamSpeex](class_audiostreamspeex) |  | [PhysicsShapeQueryResult](class_physicsshapequeryresult) | 
-| **B** | [BakedLight](class_bakedlight) |  | [PinJoint](class_pinjoint) | 
-|  | [BakedLightInstance](class_bakedlightinstance) |  | [PinJoint2D](class_pinjoint2d) | 
-|  | [BakedLightSampler](class_bakedlightsampler) |  | [Plane](class_plane) | 
-|  | [BaseButton](class_basebutton) |  | [PlaneShape](class_planeshape) | 
-|  | [BitMap](class_bitmap) |  | [Polygon2D](class_polygon2d) | 
-|  | [BoneAttachment](class_boneattachment) |  | [PolygonPathFinder](class_polygonpathfinder) | 
-|  | [BoxContainer](class_boxcontainer) |  | [Popup](class_popup) | 
-|  | [BoxShape](class_boxshape) |  | [PopupDialog](class_popupdialog) | 
-|  | [Button](class_button) |  | [PopupMenu](class_popupmenu) | 
-|  | [ButtonArray](class_buttonarray) |  | [PopupPanel](class_popuppanel) | 
-|  | [ButtonGroup](class_buttongroup) |  | [Portal](class_portal) | 
-| **C** | [Camera](class_camera) |  | [Position2D](class_position2d) | 
-|  | [Camera2D](class_camera2d) |  | [Position3D](class_position3d) | 
-|  | [CanvasItem](class_canvasitem) |  | [ProgressBar](class_progressbar) | 
-|  | [CanvasLayer](class_canvaslayer) |  | [ProximityGroup](class_proximitygroup) | 
-|  | [CapsuleShape](class_capsuleshape) | **Q** | [Quad](class_quad) | 
-|  | [CapsuleShape2D](class_capsuleshape2d) |  | [Quat](class_quat) | 
-|  | [CenterContainer](class_centercontainer) | **R** | [RID](class_rid) | 
-|  | [CheckButton](class_checkbutton) |  | [Range](class_range) | 
-|  | [CircleShape2D](class_circleshape2d) |  | [RawArray](class_rawarray) | 
-|  | [CollisionObject](class_collisionobject) |  | [RayCast](class_raycast) | 
-|  | [CollisionObject2D](class_collisionobject2d) |  | [RayCast2D](class_raycast2d) | 
-|  | [CollisionPolygon](class_collisionpolygon) |  | [RayShape](class_rayshape) | 
-|  | [CollisionPolygon2D](class_collisionpolygon2d) |  | [RayShape2D](class_rayshape2d) | 
-|  | [CollisionShape](class_collisionshape) |  | [RealArray](class_realarray) | 
-|  | [CollisionShape2D](class_collisionshape2d) |  | [Rect2](class_rect2) | 
-|  | [Color](class_color) |  | [RectangleShape2D](class_rectangleshape2d) | 
-|  | [ColorArray](class_colorarray) |  | [Reference](class_reference) | 
-|  | [ColorPicker](class_colorpicker) |  | [ReferenceFrame](class_referenceframe) | 
-|  | [ColorPickerButton](class_colorpickerbutton) |  | [RegEx](class_regex) | 
-|  | [ConcavePolygonShape](class_concavepolygonshape) |  | [RemoteTransform2D](class_remotetransform2d) | 
-|  | [ConcavePolygonShape2D](class_concavepolygonshape2d) |  | [RenderTargetTexture](class_rendertargettexture) | 
-|  | [ConeTwistJoint](class_conetwistjoint) |  | [Resource](class_resource) | 
-|  | [ConfigFile](class_configfile) |  | [ResourceImportMetadata](class_resourceimportmetadata) | 
-|  | [ConfirmationDialog](class_confirmationdialog) |  | [ResourceInteractiveLoader](class_resourceinteractiveloader) | 
-|  | [Container](class_container) |  | [ResourceLoader](class_resourceloader) | 
-|  | [Control](class_control) |  | [ResourcePreloader](class_resourcepreloader) | 
-|  | [ConvexPolygonShape](class_convexpolygonshape) |  | [ResourceSaver](class_resourcesaver) | 
-|  | [ConvexPolygonShape2D](class_convexpolygonshape2d) |  | [RichTextLabel](class_richtextlabel) | 
-|  | [CubeMap](class_cubemap) |  | [RigidBody](class_rigidbody) | 
-|  | [Curve2D](class_curve2d) |  | [RigidBody2D](class_rigidbody2d) | 
-|  | [Curve3D](class_curve3d) |  | [Room](class_room) | 
-| **D** | [DampedSpringJoint2D](class_dampedspringjoint2d) |  | [RoomBounds](class_roombounds) | 
-|  | [Dictionary](class_dictionary) | **S** | [Sample](class_sample) | 
-|  | [DirectionalLight](class_directionallight) |  | [SampleLibrary](class_samplelibrary) | 
-|  | [Directory](class_directory) |  | [SamplePlayer](class_sampleplayer) | 
-| **E** | [EditorImportPlugin](class_editorimportplugin) |  | [SamplePlayer2D](class_sampleplayer2d) | 
-|  | [EditorPlugin](class_editorplugin) |  | [SceneTree](class_scenetree) | 
-|  | [EditorScenePostImport](class_editorscenepostimport) |  | [Script](class_script) | 
-|  | [EditorScript](class_editorscript) |  | [ScrollBar](class_scrollbar) | 
-|  | [EmptyControl](class_emptycontrol) |  | [ScrollContainer](class_scrollcontainer) | 
-|  | [Environment](class_environment) |  | [SegmentShape2D](class_segmentshape2d) | 
-|  | [EventPlayer](class_eventplayer) |  | [Semaphore](class_semaphore) | 
-|  | [EventStream](class_eventstream) |  | [Separator](class_separator) | 
-|  | [EventStreamChibi](class_eventstreamchibi) |  | [Shader](class_shader) | 
-| **F** | [File](class_file) |  | [ShaderMaterial](class_shadermaterial) | 
-|  | [FileDialog](class_filedialog) |  | [Shape](class_shape) | 
-|  | [FixedMaterial](class_fixedmaterial) |  | [Shape2D](class_shape2d) | 
-|  | [Font](class_font) |  | [Skeleton](class_skeleton) | 
-|  | [FuncRef](class_funcref) |  | [Slider](class_slider) | 
-| **G** | [GDFunctionState](class_gdfunctionstate) |  | [SliderJoint](class_sliderjoint) | 
-|  | [GDNativeClass](class_gdnativeclass) |  | [SoundPlayer2D](class_soundplayer2d) | 
-|  | [GDScript](class_gdscript) |  | [SoundRoomParams](class_soundroomparams) | 
-|  | [Generic6DOFJoint](class_generic6dofjoint) |  | [Spatial](class_spatial) | 
-|  | [Geometry](class_geometry) |  | [SpatialPlayer](class_spatialplayer) | 
-|  | [GeometryInstance](class_geometryinstance) |  | [SpatialSamplePlayer](class_spatialsampleplayer) | 
-|  | [Globals](class_globals) |  | [SpatialSound2DServer](class_spatialsound2dserver) | 
-|  | [GridContainer](class_gridcontainer) |  | [SpatialSound2DServerSW](class_spatialsound2dserversw) | 
-|  | [GridMap](class_gridmap) |  | [SpatialSoundServer](class_spatialsoundserver) | 
-|  | [GrooveJoint2D](class_groovejoint2d) |  | [SpatialSoundServerSW](class_spatialsoundserversw) | 
-| **H** | [HBoxContainer](class_hboxcontainer) |  | [SpatialStreamPlayer](class_spatialstreamplayer) | 
-|  | [HButtonArray](class_hbuttonarray) |  | [SphereShape](class_sphereshape) | 
-|  | [HScrollBar](class_hscrollbar) |  | [SpinBox](class_spinbox) | 
-|  | [HSeparator](class_hseparator) |  | [SplitContainer](class_splitcontainer) | 
-|  | [HSlider](class_hslider) |  | [SpotLight](class_spotlight) | 
-|  | [HSplitContainer](class_hsplitcontainer) |  | [Sprite](class_sprite) | 
-|  | [HTTPClient](class_httpclient) |  | [Sprite3D](class_sprite3d) | 
-|  | [HingeJoint](class_hingejoint) |  | [SpriteBase3D](class_spritebase3d) | 
-| **I** | [IP](class_ip) |  | [SpriteFrames](class_spriteframes) | 
-|  | [IP_Unix](class_ip_unix) |  | [StaticBody](class_staticbody) | 
-|  | [Image](class_image) |  | [StaticBody2D](class_staticbody2d) | 
-|  | [ImageTexture](class_imagetexture) |  | [StreamPeer](class_streampeer) | 
-|  | [ImmediateGeometry](class_immediategeometry) |  | [StreamPeerSSL](class_streampeerssl) | 
-|  | [Input](class_input) |  | [StreamPeerTCP](class_streampeertcp) | 
-|  | [InputDefault](class_inputdefault) |  | [StreamPlayer](class_streamplayer) | 
-|  | [InputEvent](class_inputevent) |  | [String](class_string) | 
-|  | [InputEventAction](class_inputeventaction) |  | [StringArray](class_stringarray) | 
-|  | [InputEventJoyButton](class_inputeventjoybutton) |  | [StyleBox](class_stylebox) | 
-|  | [InputEventJoyMotion](class_inputeventjoymotion) |  | [StyleBoxEmpty](class_styleboxempty) | 
-|  | [InputEventKey](class_inputeventkey) |  | [StyleBoxFlat](class_styleboxflat) | 
-|  | [InputEventMouseButton](class_inputeventmousebutton) |  | [StyleBoxImageMask](class_styleboximagemask) | 
-|  | [InputEventMouseMotion](class_inputeventmousemotion) |  | [StyleBoxTexture](class_styleboxtexture) | 
-|  | [InputEventScreenDrag](class_inputeventscreendrag) |  | [SurfaceTool](class_surfacetool) | 
-|  | [InputEventScreenTouch](class_inputeventscreentouch) | **T** | [TCP_Server](class_tcp_server) | 
-|  | [InputMap](class_inputmap) |  | [TabContainer](class_tabcontainer) | 
-|  | [IntArray](class_intarray) |  | [Tabs](class_tabs) | 
-|  | [InterpolatedCamera](class_interpolatedcamera) |  | [TestCube](class_testcube) | 
-| **J** | [Joint](class_joint) |  | [TextEdit](class_textedit) | 
-|  | [Joint2D](class_joint2d) |  | [Texture](class_texture) | 
-| **K** | [KinematicBody](class_kinematicbody) |  | [TextureButton](class_texturebutton) | 
-|  | [KinematicBody2D](class_kinematicbody2d) |  | [TextureFrame](class_textureframe) | 
-| **L** | [Label](class_label) |  | [TextureProgress](class_textureprogress) | 
-|  | [LargeTexture](class_largetexture) |  | [Theme](class_theme) | 
-|  | [Light](class_light) |  | [Thread](class_thread) | 
-|  | [LineEdit](class_lineedit) |  | [TileMap](class_tilemap) | 
-|  | [LineShape2D](class_lineshape2d) |  | [TileSet](class_tileset) | 
-| **M** | [MainLoop](class_mainloop) |  | [Timer](class_timer) | 
+| **@** | [@GDScript](class_@gdscript) |  | [ParallaxBackground](class_parallaxbackground) | 
+|  | [@Global Scope](class_@global scope) |  | [ParallaxLayer](class_parallaxlayer) | 
+| **A** | [AABB](class_aabb) |  | [ParticleAttractor2D](class_particleattractor2d) | 
+|  | [AcceptDialog](class_acceptdialog) |  | [Particles](class_particles) | 
+|  | [AnimatedSprite](class_animatedsprite) |  | [Particles2D](class_particles2d) | 
+|  | [AnimatedSprite3D](class_animatedsprite3d) |  | [Path](class_path) | 
+|  | [Animation](class_animation) |  | [Path2D](class_path2d) | 
+|  | [AnimationPlayer](class_animationplayer) |  | [PathFollow](class_pathfollow) | 
+|  | [AnimationTreePlayer](class_animationtreeplayer) |  | [PathFollow2D](class_pathfollow2d) | 
+|  | [Area](class_area) |  | [PathRemap](class_pathremap) | 
+|  | [Area2D](class_area2d) |  | [Performance](class_performance) | 
+|  | [Array](class_array) |  | [Physics2DDirectBodyState](class_physics2ddirectbodystate) | 
+|  | [AtlasTexture](class_atlastexture) |  | [Physics2DDirectBodyStateSW](class_physics2ddirectbodystatesw) | 
+|  | [AudioServer](class_audioserver) |  | [Physics2DDirectSpaceState](class_physics2ddirectspacestate) | 
+|  | [AudioServerSW](class_audioserversw) |  | [Physics2DServer](class_physics2dserver) | 
+|  | [AudioStream](class_audiostream) |  | [Physics2DServerSW](class_physics2dserversw) | 
+|  | [AudioStreamGibberish](class_audiostreamgibberish) |  | [Physics2DShapeQueryParameters](class_physics2dshapequeryparameters) | 
+|  | [AudioStreamMPC](class_audiostreammpc) |  | [Physics2DShapeQueryResult](class_physics2dshapequeryresult) | 
+|  | [AudioStreamOGGVorbis](class_audiostreamoggvorbis) |  | [Physics2DTestMotionResult](class_physics2dtestmotionresult) | 
+|  | [AudioStreamResampled](class_audiostreamresampled) |  | [PhysicsBody](class_physicsbody) | 
+|  | [AudioStreamSpeex](class_audiostreamspeex) |  | [PhysicsBody2D](class_physicsbody2d) | 
+| **B** | [BackBufferCopy](class_backbuffercopy) |  | [PhysicsDirectBodyState](class_physicsdirectbodystate) | 
+|  | [BakedLight](class_bakedlight) |  | [PhysicsDirectBodyStateSW](class_physicsdirectbodystatesw) | 
+|  | [BakedLightInstance](class_bakedlightinstance) |  | [PhysicsDirectSpaceState](class_physicsdirectspacestate) | 
+|  | [BakedLightSampler](class_bakedlightsampler) |  | [PhysicsServer](class_physicsserver) | 
+|  | [BaseButton](class_basebutton) |  | [PhysicsServerSW](class_physicsserversw) | 
+|  | [BitMap](class_bitmap) |  | [PhysicsShapeQueryParameters](class_physicsshapequeryparameters) | 
+|  | [BoneAttachment](class_boneattachment) |  | [PhysicsShapeQueryResult](class_physicsshapequeryresult) | 
+|  | [BoxContainer](class_boxcontainer) |  | [PinJoint](class_pinjoint) | 
+|  | [BoxShape](class_boxshape) |  | [PinJoint2D](class_pinjoint2d) | 
+|  | [Button](class_button) |  | [Plane](class_plane) | 
+|  | [ButtonArray](class_buttonarray) |  | [PlaneShape](class_planeshape) | 
+|  | [ButtonGroup](class_buttongroup) |  | [Polygon2D](class_polygon2d) | 
+| **C** | [Camera](class_camera) |  | [PolygonPathFinder](class_polygonpathfinder) | 
+|  | [Camera2D](class_camera2d) |  | [Popup](class_popup) | 
+|  | [CanvasItem](class_canvasitem) |  | [PopupDialog](class_popupdialog) | 
+|  | [CanvasItemMaterial](class_canvasitemmaterial) |  | [PopupMenu](class_popupmenu) | 
+|  | [CanvasItemShader](class_canvasitemshader) |  | [PopupPanel](class_popuppanel) | 
+|  | [CanvasItemShaderGraph](class_canvasitemshadergraph) |  | [Portal](class_portal) | 
+|  | [CanvasLayer](class_canvaslayer) |  | [Position2D](class_position2d) | 
+|  | [CanvasModulate](class_canvasmodulate) |  | [Position3D](class_position3d) | 
+|  | [CapsuleShape](class_capsuleshape) |  | [ProgressBar](class_progressbar) | 
+|  | [CapsuleShape2D](class_capsuleshape2d) |  | [ProximityGroup](class_proximitygroup) | 
+|  | [CenterContainer](class_centercontainer) | **Q** | [Quad](class_quad) | 
+|  | [CheckBox](class_checkbox) |  | [Quat](class_quat) | 
+|  | [CheckButton](class_checkbutton) | **R** | [RID](class_rid) | 
+|  | [CircleShape2D](class_circleshape2d) |  | [Range](class_range) | 
+|  | [CollisionObject](class_collisionobject) |  | [RawArray](class_rawarray) | 
+|  | [CollisionObject2D](class_collisionobject2d) |  | [RayCast](class_raycast) | 
+|  | [CollisionPolygon](class_collisionpolygon) |  | [RayCast2D](class_raycast2d) | 
+|  | [CollisionPolygon2D](class_collisionpolygon2d) |  | [RayShape](class_rayshape) | 
+|  | [CollisionShape](class_collisionshape) |  | [RayShape2D](class_rayshape2d) | 
+|  | [CollisionShape2D](class_collisionshape2d) |  | [RealArray](class_realarray) | 
+|  | [Color](class_color) |  | [Rect2](class_rect2) | 
+|  | [ColorArray](class_colorarray) |  | [RectangleShape2D](class_rectangleshape2d) | 
+|  | [ColorPicker](class_colorpicker) |  | [Reference](class_reference) | 
+|  | [ColorPickerButton](class_colorpickerbutton) |  | [ReferenceFrame](class_referenceframe) | 
+|  | [ConcavePolygonShape](class_concavepolygonshape) |  | [RegEx](class_regex) | 
+|  | [ConcavePolygonShape2D](class_concavepolygonshape2d) |  | [RemoteTransform2D](class_remotetransform2d) | 
+|  | [ConeTwistJoint](class_conetwistjoint) |  | [RenderTargetTexture](class_rendertargettexture) | 
+|  | [ConfigFile](class_configfile) |  | [Resource](class_resource) | 
+|  | [ConfirmationDialog](class_confirmationdialog) |  | [ResourceImportMetadata](class_resourceimportmetadata) | 
+|  | [Container](class_container) |  | [ResourceInteractiveLoader](class_resourceinteractiveloader) | 
+|  | [Control](class_control) |  | [ResourceLoader](class_resourceloader) | 
+|  | [ConvexPolygonShape](class_convexpolygonshape) |  | [ResourcePreloader](class_resourcepreloader) | 
+|  | [ConvexPolygonShape2D](class_convexpolygonshape2d) |  | [ResourceSaver](class_resourcesaver) | 
+|  | [CubeMap](class_cubemap) |  | [RichTextLabel](class_richtextlabel) | 
+|  | [Curve2D](class_curve2d) |  | [RigidBody](class_rigidbody) | 
+|  | [Curve3D](class_curve3d) |  | [RigidBody2D](class_rigidbody2d) | 
+| **D** | [DampedSpringJoint2D](class_dampedspringjoint2d) |  | [Room](class_room) | 
+|  | [Dictionary](class_dictionary) |  | [RoomBounds](class_roombounds) | 
+|  | [DirectionalLight](class_directionallight) | **S** | [Sample](class_sample) | 
+|  | [Directory](class_directory) |  | [SampleLibrary](class_samplelibrary) | 
+| **E** | [EditorImportPlugin](class_editorimportplugin) |  | [SamplePlayer](class_sampleplayer) | 
+|  | [EditorPlugin](class_editorplugin) |  | [SamplePlayer2D](class_sampleplayer2d) | 
+|  | [EditorScenePostImport](class_editorscenepostimport) |  | [SceneTree](class_scenetree) | 
+|  | [EditorScript](class_editorscript) |  | [Script](class_script) | 
+|  | [Environment](class_environment) |  | [ScrollBar](class_scrollbar) | 
+|  | [EventPlayer](class_eventplayer) |  | [ScrollContainer](class_scrollcontainer) | 
+|  | [EventStream](class_eventstream) |  | [SegmentShape2D](class_segmentshape2d) | 
+|  | [EventStreamChibi](class_eventstreamchibi) |  | [Semaphore](class_semaphore) | 
+| **F** | [File](class_file) |  | [Separator](class_separator) | 
+|  | [FileDialog](class_filedialog) |  | [Shader](class_shader) | 
+|  | [FixedMaterial](class_fixedmaterial) |  | [ShaderGraph](class_shadergraph) | 
+|  | [Font](class_font) |  | [ShaderMaterial](class_shadermaterial) | 
+|  | [FuncRef](class_funcref) |  | [Shape](class_shape) | 
+| **G** | [GDFunctionState](class_gdfunctionstate) |  | [Shape2D](class_shape2d) | 
+|  | [GDNativeClass](class_gdnativeclass) |  | [Skeleton](class_skeleton) | 
+|  | [GDScript](class_gdscript) |  | [Slider](class_slider) | 
+|  | [Generic6DOFJoint](class_generic6dofjoint) |  | [SliderJoint](class_sliderjoint) | 
+|  | [Geometry](class_geometry) |  | [SoundPlayer2D](class_soundplayer2d) | 
+|  | [GeometryInstance](class_geometryinstance) |  | [SoundRoomParams](class_soundroomparams) | 
+|  | [Globals](class_globals) |  | [Spatial](class_spatial) | 
+|  | [GraphEdit](class_graphedit) |  | [SpatialPlayer](class_spatialplayer) | 
+|  | [GraphNode](class_graphnode) |  | [SpatialSamplePlayer](class_spatialsampleplayer) | 
+|  | [GridContainer](class_gridcontainer) |  | [SpatialSound2DServer](class_spatialsound2dserver) | 
+|  | [GridMap](class_gridmap) |  | [SpatialSound2DServerSW](class_spatialsound2dserversw) | 
+|  | [GrooveJoint2D](class_groovejoint2d) |  | [SpatialSoundServer](class_spatialsoundserver) | 
+| **H** | [HBoxContainer](class_hboxcontainer) |  | [SpatialSoundServerSW](class_spatialsoundserversw) | 
+|  | [HButtonArray](class_hbuttonarray) |  | [SpatialStreamPlayer](class_spatialstreamplayer) | 
+|  | [HScrollBar](class_hscrollbar) |  | [SphereShape](class_sphereshape) | 
+|  | [HSeparator](class_hseparator) |  | [SpinBox](class_spinbox) | 
+|  | [HSlider](class_hslider) |  | [SplitContainer](class_splitcontainer) | 
+|  | [HSplitContainer](class_hsplitcontainer) |  | [SpotLight](class_spotlight) | 
+|  | [HTTPClient](class_httpclient) |  | [Sprite](class_sprite) | 
+|  | [HingeJoint](class_hingejoint) |  | [Sprite3D](class_sprite3d) | 
+| **I** | [IP](class_ip) |  | [SpriteBase3D](class_spritebase3d) | 
+|  | [IP_Unix](class_ip_unix) |  | [SpriteFrames](class_spriteframes) | 
+|  | [Image](class_image) |  | [StaticBody](class_staticbody) | 
+|  | [ImageTexture](class_imagetexture) |  | [StaticBody2D](class_staticbody2d) | 
+|  | [ImmediateGeometry](class_immediategeometry) |  | [StreamPeer](class_streampeer) | 
+|  | [Input](class_input) |  | [StreamPeerSSL](class_streampeerssl) | 
+|  | [InputDefault](class_inputdefault) |  | [StreamPeerTCP](class_streampeertcp) | 
+|  | [InputEvent](class_inputevent) |  | [StreamPlayer](class_streamplayer) | 
+|  | [InputEventAction](class_inputeventaction) |  | [String](class_string) | 
+|  | [InputEventJoyButton](class_inputeventjoybutton) |  | [StringArray](class_stringarray) | 
+|  | [InputEventJoyMotion](class_inputeventjoymotion) |  | [StyleBox](class_stylebox) | 
+|  | [InputEventKey](class_inputeventkey) |  | [StyleBoxEmpty](class_styleboxempty) | 
+|  | [InputEventMouseButton](class_inputeventmousebutton) |  | [StyleBoxFlat](class_styleboxflat) | 
+|  | [InputEventMouseMotion](class_inputeventmousemotion) |  | [StyleBoxImageMask](class_styleboximagemask) | 
+|  | [InputEventScreenDrag](class_inputeventscreendrag) |  | [StyleBoxTexture](class_styleboxtexture) | 
+|  | [InputEventScreenTouch](class_inputeventscreentouch) |  | [SurfaceTool](class_surfacetool) | 
+|  | [InputMap](class_inputmap) | **T** | [TCP_Server](class_tcp_server) | 
+|  | [IntArray](class_intarray) |  | [TabContainer](class_tabcontainer) | 
+|  | [InterpolatedCamera](class_interpolatedcamera) |  | [Tabs](class_tabs) | 
+| **J** | [Joint](class_joint) |  | [TestCube](class_testcube) | 
+|  | [Joint2D](class_joint2d) |  | [TextEdit](class_textedit) | 
+| **K** | [KinematicBody](class_kinematicbody) |  | [Texture](class_texture) | 
+|  | [KinematicBody2D](class_kinematicbody2d) |  | [TextureButton](class_texturebutton) | 
+| **L** | [Label](class_label) |  | [TextureFrame](class_textureframe) | 
+|  | [LargeTexture](class_largetexture) |  | [TextureProgress](class_textureprogress) | 
+|  | [Light](class_light) |  | [Theme](class_theme) | 
+|  | [Light2D](class_light2d) |  | [Thread](class_thread) | 
+|  | [LightOccluder2D](class_lightoccluder2d) |  | [TileMap](class_tilemap) | 
+|  | [LineEdit](class_lineedit) |  | [TileSet](class_tileset) | 
+|  | [LineShape2D](class_lineshape2d) |  | [Timer](class_timer) | 
+| **M** | [MainLoop](class_mainloop) |  | [ToolButton](class_toolbutton) | 
 |  | [MarginContainer](class_margincontainer) |  | [TouchScreenButton](class_touchscreenbutton) | 
 |  | [Marshalls](class_marshalls) |  | [Transform](class_transform) | 
 |  | [Material](class_material) |  | [Translation](class_translation) | 
-|  | [Matrix3](class_matrix3) |  | [TranslationServer](class_translationserver) | 
-|  | [Matrix32](class_matrix32) |  | [Tree](class_tree) | 
-|  | [MenuButton](class_menubutton) |  | [TreeItem](class_treeitem) | 
-|  | [Mesh](class_mesh) |  | [Tween](class_tween) | 
-|  | [MeshDataTool](class_meshdatatool) | **U** | [UnshadedMaterial](class_unshadedmaterial) | 
-|  | [MeshInstance](class_meshinstance) | **V** | [VBoxContainer](class_vboxcontainer) | 
-|  | [MeshLibrary](class_meshlibrary) |  | [VButtonArray](class_vbuttonarray) | 
-|  | [MultiMesh](class_multimesh) |  | [VScrollBar](class_vscrollbar) | 
-|  | [MultiMeshInstance](class_multimeshinstance) |  | [VSeparator](class_vseparator) | 
-|  | [Mutex](class_mutex) |  | [VSlider](class_vslider) | 
-| **N** | [Navigation](class_navigation) |  | [VSplitContainer](class_vsplitcontainer) | 
-|  | [NavigationMesh](class_navigationmesh) |  | [Vector2](class_vector2) | 
-|  | [NavigationMeshInstance](class_navigationmeshinstance) |  | [Vector2Array](class_vector2array) | 
-|  | [Nil](class_nil) |  | [Vector3](class_vector3) | 
-|  | [Node](class_node) |  | [Vector3Array](class_vector3array) | 
-|  | [Node2D](class_node2d) |  | [VehicleBody](class_vehiclebody) | 
-|  | [NodePath](class_nodepath) |  | [VehicleWheel](class_vehiclewheel) | 
-| **O** | [OS](class_os) |  | [VideoPlayer](class_videoplayer) | 
-|  | [Object](class_object) |  | [VideoStream](class_videostream) | 
-|  | [OmniLight](class_omnilight) |  | [Viewport](class_viewport) | 
-|  | [OptionButton](class_optionbutton) |  | [ViewportSprite](class_viewportsprite) | 
-| **P** | [PCKPacker](class_pckpacker) |  | [VisibilityEnabler](class_visibilityenabler) | 
-|  | [PHashTranslation](class_phashtranslation) |  | [VisibilityEnabler2D](class_visibilityenabler2d) | 
-|  | [PackedDataContainer](class_packeddatacontainer) |  | [VisibilityNotifier](class_visibilitynotifier) | 
-|  | [PackedDataContainerRef](class_packeddatacontainerref) |  | [VisibilityNotifier2D](class_visibilitynotifier2d) | 
-|  | [PackedScene](class_packedscene) |  | [VisualInstance](class_visualinstance) | 
-|  | [PacketPeer](class_packetpeer) |  | [VisualServer](class_visualserver) | 
-|  | [PacketPeerStream](class_packetpeerstream) | **W** | [WindowDialog](class_windowdialog) | 
-|  | [PacketPeerUDP](class_packetpeerudp) |  | [World](class_world) | 
-|  | [Panel](class_panel) |  | [World2D](class_world2d) | 
-|  | [PanelContainer](class_panelcontainer) |  | [WorldEnvironment](class_worldenvironment) | 
-|  | [ParallaxBackground](class_parallaxbackground) | **X** | [XMLParser](class_xmlparser) | 
-|  | [ParallaxLayer](class_parallaxlayer) | **Y** | [YSort](class_ysort) | 
-|  | [ParticleAttractor2D](class_particleattractor2d) | **b** | [bool](class_bool) | 
-|  | [ParticleSystemMaterial](class_particlesystemmaterial) | **f** | [float](class_float) | 
-|  | [Particles](class_particles) | **i** | [int](class_int) | 
-|  | [Particles2D](class_particles2d) | 
-|  | [Path](class_path) | 
+|  | [MaterialShader](class_materialshader) |  | [TranslationServer](class_translationserver) | 
+|  | [MaterialShaderGraph](class_materialshadergraph) |  | [Tree](class_tree) | 
+|  | [Matrix3](class_matrix3) |  | [TreeItem](class_treeitem) | 
+|  | [Matrix32](class_matrix32) |  | [Tween](class_tween) | 
+|  | [MenuButton](class_menubutton) | **V** | [VBoxContainer](class_vboxcontainer) | 
+|  | [Mesh](class_mesh) |  | [VButtonArray](class_vbuttonarray) | 
+|  | [MeshDataTool](class_meshdatatool) |  | [VScrollBar](class_vscrollbar) | 
+|  | [MeshInstance](class_meshinstance) |  | [VSeparator](class_vseparator) | 
+|  | [MeshLibrary](class_meshlibrary) |  | [VSlider](class_vslider) | 
+|  | [MultiMesh](class_multimesh) |  | [VSplitContainer](class_vsplitcontainer) | 
+|  | [MultiMeshInstance](class_multimeshinstance) |  | [Vector2](class_vector2) | 
+|  | [Mutex](class_mutex) |  | [Vector2Array](class_vector2array) | 
+| **N** | [Navigation](class_navigation) |  | [Vector3](class_vector3) | 
+|  | [Navigation2D](class_navigation2d) |  | [Vector3Array](class_vector3array) | 
+|  | [NavigationMesh](class_navigationmesh) |  | [VehicleBody](class_vehiclebody) | 
+|  | [NavigationMeshInstance](class_navigationmeshinstance) |  | [VehicleWheel](class_vehiclewheel) | 
+|  | [NavigationPolygon](class_navigationpolygon) |  | [VideoPlayer](class_videoplayer) | 
+|  | [NavigationPolygonInstance](class_navigationpolygoninstance) |  | [VideoStream](class_videostream) | 
+|  | [Nil](class_nil) |  | [Viewport](class_viewport) | 
+|  | [Node](class_node) |  | [ViewportSprite](class_viewportsprite) | 
+|  | [Node2D](class_node2d) |  | [VisibilityEnabler](class_visibilityenabler) | 
+|  | [NodePath](class_nodepath) |  | [VisibilityEnabler2D](class_visibilityenabler2d) | 
+| **O** | [OS](class_os) |  | [VisibilityNotifier](class_visibilitynotifier) | 
+|  | [Object](class_object) |  | [VisibilityNotifier2D](class_visibilitynotifier2d) | 
+|  | [OccluderPolygon2D](class_occluderpolygon2d) |  | [VisualInstance](class_visualinstance) | 
+|  | [OmniLight](class_omnilight) |  | [VisualServer](class_visualserver) | 
+|  | [OptionButton](class_optionbutton) | **W** | [WeakRef](class_weakref) | 
+| **P** | [PCKPacker](class_pckpacker) |  | [WindowDialog](class_windowdialog) | 
+|  | [PHashTranslation](class_phashtranslation) |  | [World](class_world) | 
+|  | [PackedDataContainer](class_packeddatacontainer) |  | [World2D](class_world2d) | 
+|  | [PackedDataContainerRef](class_packeddatacontainerref) |  | [WorldEnvironment](class_worldenvironment) | 
+|  | [PackedScene](class_packedscene) | **X** | [XMLParser](class_xmlparser) | 
+|  | [PacketPeer](class_packetpeer) | **Y** | [YSort](class_ysort) | 
+|  | [PacketPeerStream](class_packetpeerstream) | **b** | [bool](class_bool) | 
+|  | [PacketPeerUDP](class_packetpeerudp) | **f** | [float](class_float) | 
+|  | [Panel](class_panel) | **i** | [int](class_int) | 
+|  | [PanelContainer](class_panelcontainer) | 

@@ -7,14 +7,24 @@ Items in ~~strikethrough~~ mean **the feature exists**, but documentation for it
 
 # Notice!
 
-Some types and method names are about to change in the next days, please read this:
+Some types and method names changed recently, please read this:
 * [SceneMainLoop -> SceneTree Notes](devel_scene_tree)
 
 # Roadmap
 
 * [Development Roadmap](devel_roadmap)
-* [Volunteers Needed](devel_volunteers)
+* [Community Roadmap](community_roadmap)
 * [Frequently Asked Questions](devel_faq)
+
+
+# Contributing
+
+Contributing to godot is always very appreciated by the developers and the community. 
+Be it by fixing issues or taking one of the "fun" and "not so fun" tasks. Before getting to work on anything please talk with the developers in the recently created [Developer's Mailing List].(https://groups.google.com/forum/#!forum/godot-engine).
+
+* [Fun!](devel_fun) Fun tasks to do!
+* [Not so Fun](devel_notsofun) Not so fun tasks.
+* [gsoc2015 Ideas](gsoc2015) Compiled ideas for GSOC 2015.
 
 # Tutorials
 
@@ -47,6 +57,8 @@ Some types and method names are about to change in the next days, please read th
 *  [Internationalizing a Game (Multiple Languages)](tutorial_localization)
 *  [Handling Quit Request](tutorial_quit)
 *  [Pausing The Game](tutorial_pause)
+*  [SSL Certificates](tutorial_ssl)
+*  [Changing Scenes (Advanced)](tutorial_changing_scenes)
 *  ~~[Basic Networking (TCP&UDP)](tutorial_basic_networking)~~
 *  ~~[GamePad/Keyboard-Controlled GUIs](tutorial_gp_gui)~~
 
@@ -57,9 +69,16 @@ Some types and method names are about to change in the next days, please read th
 *  [GUI Skinning](tutorial_gui_skinning)
 *  [Particle Systems (2D)](tutorial_particles_2d)
 *  [Canvas Layers](tutorial_canvas_layers)
+*  [Viewport & Canvas Transforms](tutorial_canvas_transforms)
 *  [Custom Drawing in Node2D/Control](tutorial_custom_draw_2d)
 *  [Custom GUI Controls](tutorial_custom_controls)
-*  ~~[Cut-Out Animation](tutorial_cutout)~~
+*  [Screen-Reading Shaders (texscreen() & BackBufferCopy)](tutorial_texscreen)
+*  [Ray-Casting](tutorial_raycasting) Raycasting From Code (2D and 3D).
+*  ~~[GUI Containers](tutorial_containers)~~
+*  ~~[GUI Custom Button](tutorial_gui_button)~~
+*  [Cut-Out Animation](Cutout-Animation)
+*  ~~[Physics Object Guide](tutorial_physics_objects_guide)~~
+*  ~~[Creating a Simple Space Shooter](tutorial_spaceshooter)~~
 
 #### 3D Tutorials
 *  [Creating a 3D game](tutorial_3d)
@@ -69,6 +88,9 @@ Some types and method names are about to change in the next days, please read th
 *  [Lighting](tutorial_lighting) 
 *  [Shadow Mapping](tutorial_shadow_mapping)
 *  [High Dynamic Range](tutorial_hdr)
+*  [3D Performance & Limitations](tutorial_3d_performance)
+*  [Ray-Casting](tutorial_raycasting) Raycasting From Code (2D and 3D).
+*  ~~[Procedural Geometry](tutorial_procgeom)~~ 
 *  ~~[Light Baking](tutorial_light_baking)~~ 
 *  ~~[3D Sprites](tutorial_3d_sprites)~~ 
 *  ~~[Using the AnimationTreePlayer](tutorial_animation_tree)~~
@@ -81,7 +103,7 @@ Some types and method names are about to change in the next days, please read th
 #### Math
 
 *  [Vector Math](tutorial_vector_math)
-*  ~~[Matrices & Transforms](tutorial_transforms)~~
+*  [Matrices & Transforms](tutorial_transforms)
 
 #### Advanced
 
@@ -112,6 +134,12 @@ Some types and method names are about to change in the next days, please read th
 *  [GDScript (More Efficiently)](tutorial_gdscript_efficiently) Tips and help migrating from other languages. 
 *  [Shader](shader) Built-in, portable, shader language.
 *  [Locales](locales) List of supported locale strings.
+*  [RichTextLabel BBCode](richtext_bbcode) Reference for BBCode-like markup used for RichTextLabel.
+
+#### Cheat Sheets
+
+*  [2D & 3D Keybindings](tutorial_keycheat) List of main 2D and 3D editor keyboard and mouse shortcuts.
+
 
 # Asset Pipeline
 #### General
@@ -144,3 +172,5 @@ Some types and method names are about to change in the next days, please read th
 # Advanced
 
 [Advanced](advanced) Advanced Topics (C++ Programming, File Formats, Porting, etc).
+
+(c) Juan Linietsky, Ariel Manzur, Distributed under the terms of the [CC By](https://creativecommons.org/licenses/by/3.0/legalcode) license.

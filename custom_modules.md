@@ -19,15 +19,17 @@ While it's recommended that most of a game is written in scripting (as it is an 
 
 ### Creating a New Module
 
+Before creating a module, make sure to download the source code of Godot and manage to compile it. There are tutorials in the wiki for this.
+
 To create a new module, the first step is creating a directory inside modules. If you want to maintain the module separately, you can checkout a different VCS into modules and use it.
 
-The example module will be called "sumator"
+The example module will be called "sumator", and is placed inside the Godot source tree (C:\godot refers to wherever the Godot sources are located):
 
 ```
 c:\godot> cd modules
-c:\godot> mkdir sumator
-c:\godot> cd sumator
-c:\godot\sumator>
+c:\godot\modules> mkdir sumator
+c:\godot\modules> cd sumator
+c:\godot\modules\sumator>
 ```
 
 Inside we will create a simple sumator class:
@@ -79,7 +81,7 @@ int Sumator::get_total() const {
 	return count;
 }
 
-void Sumator::_bind_methods() const {
+void Sumator::_bind_methods() {
 
 	ObjectTypeDB::bind_method("add",&Sumator::add);
 	ObjectTypeDB::bind_method("reset",&Sumator::reset);
@@ -102,6 +104,7 @@ With the following contents
 
 ```c++
 /* register_types.h */
+
 void register_sumator_types();
 void unregister_sumator_types();
 /* yes, the word in the middle must be the same as the module folder name */
@@ -111,6 +114,7 @@ void unregister_sumator_types();
 
 #include "register_types.h"
 #include "object_type_db.h"
+#include "sumator.h"
 
 void register_sumator_types() {
 
@@ -150,12 +154,12 @@ The second function allows to customize the build process for the module, like a
 And that's it. Hope it was not too complex! your module should look like this:
 
 ```
-modules/config.py
-modules/sumator.h
-modules/sumator.cpp
-modules/register_types.h
-modules/register_types.cpp
-modules/SCsub
+godot/modules/sumator/config.py
+godot/modules/sumator/sumator.h
+godot/modules/sumator/sumator.cpp
+godot/modules/sumator/register_types.h
+godot/modules/sumator/register_types.cpp
+godot/modules/sumator/SCsub
 ```
 
 You can then zip it and share the module with everyone else. When building for every platform (instructions in the previous section), your module will be included.
@@ -193,3 +197,5 @@ But this is not all, depending what you do, you will be greeted with some surpri
 * If you inherit from [Node](class_node) (or any derived node type, such as Sprite), your new class will appear in the editor, in the inheritance tree in the "Add Node" dialog.
 * If you inherit from [Resource](class_resource), it will appear int the resource list, and all the exposed properties can be serialized when saved/loaded.
 * By this same logic, you can extend the Editor and almost any area of the engine. 
+
+(c) Juan Linietsky, Ariel Manzur, Distributed under the terms of the [CC By](https://creativecommons.org/licenses/by/3.0/legalcode) license.
