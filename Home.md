@@ -1,7 +1,15 @@
 <p align="center"><img src="http://www.godotengine.org/wp/wp-content/uploads/2014/01/godot_logo_63px_alto-02-021.png"/></p>
-# Introduction
+# Public Godot Engine Wiki
 
-Welcome to the Godot Engine documentation center. The aim of these pages is to provide centralized access to all documentation-related materials.
+This wiki can be edited by anyone in the Godot community.
+Why is this special for a wiki?
+Because the official Godot wiki is closed to public edits. The community can not improve it. Which of course is pretty bad for an open source project.
+
+This is a fork of the [official Godot wiki](https://github.com/okamstudio/godot/wiki).
+I will update this fork in regular intervals.
+And of course, if they ever choose to open their wiki, I will glady remove this fork to avoid unnecessary confusion.
+
+
 
 Items in ~~strikethrough~~ mean **the feature exists**, but documentation for it has not been written yet.
 
