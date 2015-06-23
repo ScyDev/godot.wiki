@@ -1,18 +1,17 @@
 The export dialog gives you the option to encrypt your scripts with an 256bit AES key, when releasing your game. This will make sure your scripts are not stored in plain text and can not easily be ripped by some script kiddie. Of course the key needs to be stored in the binary, but if it's compiled optimized and without symbols, it would take some effort to find it.
 
-For this to work, you need to [build the Godot editor](compiling_intro) (from which you will be exporting your game) as well as the [export templates](compiling_batch_templates) from source, with that same key.
+For this to work, you need to build the [export templates](compiling_batch_templates) from source, with that same key.
 
 ## Step by step (Linux)
 
 1. Generate a 256bit AES key in HEX. I've used the aes-256-cbc variant from this service: https://asecuritysite.com/encryption/keygen
 2. Set this key as environment variable in the console that you will use to compile Godot, like this: 
 ```export SCRIPT_AES256_ENCRYPTION_KEY="your_key" ```
-3. Compile Godot editor
-4. Compile Godot export templates
-5. Pack all those templates in a single ZIP, then rename it to *.TPZ
-6. Start that freshly built Godot editor and use "Settings -> Install Export Templates"
-7. Set the encryption key from above in the export dialog
-8. Your exported game should run with encrypted scripts now
+3. Compile Godot export templates
+4. Pack all those templates in a single ZIP, then rename it to *.TPZ
+5. Start that freshly built Godot editor and use "Settings -> Install Export Templates"
+6. Set the encryption key from above in the export dialog
+7. Your exported game should run with encrypted scripts now
 
 ## Possible Errors
 
