@@ -18,14 +18,10 @@ For compiling under Linux or other Unix variants, the following is requiered:
 
 Start a terminal, go to the root dir of the engine source code and type:
 ```
-user@host:~/godot$ scons platform=x11
-```
-
-In order to have your build run with the same performance as the official builds, compile with  target=release_debug, otherwise your Godot will run at half speed:
-
-```
 user@host:~/godot$ scons platform=x11 target=release_debug -j4
 ```
+
+In order to have your build run with the same performance as the official builds, compile with  target=release_debug, otherwise your Godot will run at only half speed.
 
 The flag -j4 tells scons to use 4 CPU cores.
 
