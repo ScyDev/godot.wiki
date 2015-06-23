@@ -9,7 +9,7 @@ For this to work, you need to build the [export templates](compiling_batch_templ
 ```export SCRIPT_AES256_ENCRYPTION_KEY="your_key" ```
 3. Compile Godot export templates
 4. Pack all those templates in a single ZIP, then rename it to *.TPZ
-5. Start that freshly built Godot editor and use "Settings -> Install Export Templates"
+5. Start Godot and use "Settings -> Install Export Templates"
 6. Set the encryption key from above in the export dialog
 7. Your exported game should run with encrypted scripts now
 
