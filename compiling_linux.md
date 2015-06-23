@@ -25,6 +25,8 @@ If all goes well, the resulting binary executable will be placed in the "bin" su
 
 ### Building Export Templates
 
+Use this [shell script](compiling_batch_templates), that does all the things below.
+
 To build Linux export templates, run the build system with the following parameters:
 
 (32 bits)
