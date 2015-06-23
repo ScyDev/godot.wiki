@@ -21,6 +21,12 @@ Start a terminal, go to the root dir of the engine source code and type:
 user@host:~/godot$ scons platform=x11
 ```
 
+In order to have your build run with the same performance as the official builds, compile with  target=release_debug, otherwise your Godot will run at half speed:
+
+```
+scons platform=x11 target=release_debug
+```
+
 If all goes well, the resulting binary executable will be placed in the "bin" subdirectory. This executable file contains the whole engine and runs without any dependencies. Executing it will bring up the project manager.
 
 ### Building Export Templates
