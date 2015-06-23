@@ -24,8 +24,10 @@ user@host:~/godot$ scons platform=x11
 In order to have your build run with the same performance as the official builds, compile with  target=release_debug, otherwise your Godot will run at half speed:
 
 ```
-scons platform=x11 target=release_debug
+user@host:~/godot$ scons platform=x11 target=release_debug -j4
 ```
+
+The flag -j4 tell scons to use 4 CPU cores.
 
 If all goes well, the resulting binary executable will be placed in the "bin" subdirectory. This executable file contains the whole engine and runs without any dependencies. Executing it will bring up the project manager.
 
