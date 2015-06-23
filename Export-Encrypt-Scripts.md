@@ -6,7 +6,7 @@ For this to work, you need to [build the Godot editor](compiling_intro) (from wh
 
 1. Generate a 256bit AES key in HEX. I've used the aes-256-cbc variant from this service: https://asecuritysite.com/encryption/keygen
 2. Set this key as environment variable in the console that you will use to compile Godot, like this: 
-````export SCRIPT_AES256_ENCRYPTION_KEY="your_key" ```
+```export SCRIPT_AES256_ENCRYPTION_KEY="your_key" ```
 3. Compile Godot editor
 4. Compile Godot export templates
 5. Pack all those templates in a single ZIP, then rename it to *.TPZ
