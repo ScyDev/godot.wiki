@@ -2,7 +2,9 @@
 
 The following is almost the same exact script we use to build all the export templates that go to the site. If you want to build or roll them yourself, this might be of use.
 
-(note: mac stuff is missing)
+# Attention!!!
+Templates for OS X can actually only be built on OS X with XCode.
+Win 32 bit non-debug templates will crash, if they are not built on Windows.
 
 ```bash
 #This script is intended to run on Linux or OSX. Cygwin might work.
