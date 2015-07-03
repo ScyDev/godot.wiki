@@ -14,7 +14,7 @@ So, please get at least a little familiar with it if you are planning to build G
 
 ### WARNING!!! 
 
-> Templates built for platform Win32 will only work if the are compiled on Windows. If you compile it on Linux it will crash. 
+> Non-debug templates built for platform Win32 will only work if the are compiled on Windows. If you compile it on Linux it will crash. 
 
 ### Platform Selection
 
