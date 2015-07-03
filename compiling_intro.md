@@ -44,6 +44,8 @@ scons: `.' is up to date.
 scons: done building targets.
 ```
 
+> WARNING!!! Templates built for platform Win32 will only work if the are compiled on Windows. If you compile it on Linux it will crash. 
+
 To build a platform (for example, x11), run with the platform= (or just p= to make it short) argument:
 
 ```
