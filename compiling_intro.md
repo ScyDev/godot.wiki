@@ -12,6 +12,10 @@ Godot uses [Scons](http://www.scons.org) to build. We love it, we are not changi
 
 So, please get at least a little familiar with it if you are planning to build Godot yourself.
 
+### WARNING!!! 
+
+> Templates built for platform Win32 will only work if the are compiled on Windows. If you compile it on Linux it will crash. 
+
 ### Platform Selection
 
 Godot's build system will begin by detecting the platforms it can build for. If not detected, the platform will simply not appear on the list of available platforms. The build requirements for each platform are described in the rest of this tutorial section.
@@ -43,8 +47,6 @@ scons: Building targets ...
 scons: `.' is up to date.
 scons: done building targets.
 ```
-
-> WARNING!!! Templates built for platform Win32 will only work if the are compiled on Windows. If you compile it on Linux it will crash. 
 
 To build a platform (for example, x11), run with the platform= (or just p= to make it short) argument:
 
