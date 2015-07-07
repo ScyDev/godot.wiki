@@ -12,6 +12,10 @@ Win 32 bit non-debug templates will crash, if they are not built on Windows.
 # if this flag is set, build is tagged as release in the version
 # echo $IS_RELEASE_BUILD
 
+# 64 bit AES 256 key for script encryption, if you want that
+# supply the same key in Godot export dialog
+#export SCRIPT_AES256_ENCRYPTION_KEY="generate your own key"
+
 #Need to set path to EMScripten
 export EMSCRIPTEN_ROOT=/home/to/emscripten
 
