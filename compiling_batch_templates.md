@@ -69,6 +69,8 @@ upx templates/linux_server_32
 
 # Android
 **IMPORTANT REPLACE THIS BY ACTUAL VALUES**
+# ** WARNING! ** The build script can't handle paths with spaces. Escaping the with \ or putting the path in 
+# "" doesn't help. Just avoid spaces.
 
 export ANDROID_HOME=/home/to/android-sdk
 export ANDROID_NDK_ROOT=/home/to/android-ndk
