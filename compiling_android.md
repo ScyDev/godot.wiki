@@ -18,6 +18,8 @@ For compiling under Windows, the following is requiered:
 Set the environment variable ANDROID_HOME to point to the Android SDK.
 Set the environment variable ANDROID_NDK_ROOT to point to the Android NDK.
 
+** WARNING! ** The build script can't handle paths with spaces. Escaping the with \ or putting the path in "" doesn't help. Just avoid spaces.
+
 ### Compiling
 
 Go to the root dir of the engine source code and type:
